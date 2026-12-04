@@ -1,5 +1,5 @@
 /* ==========================================================================
-   PM Industrial & Project Consultants — Main Stylesheet
+   PM Industrial Consultancy — Main Stylesheet
    Palette: Deep Navy (#012347), Teal (#015F73), Gold (#CF9114), Grey (#F4F6F8)
    ========================================================================== */
 
@@ -356,7 +356,7 @@ button {
   gap: 0.75rem;
 }
 
-/* ---------- Focused Hero + 8 Service Tabs ---------- */
+/* ---------- Focused Hero + 7 Service Tabs ---------- */
 .hero {
   position: relative;
   background: radial-gradient(circle at 85% 20%, rgba(1, 95, 115, 0.38), transparent 48%),
@@ -647,7 +647,7 @@ button {
   margin-bottom: 0;
 }
 
-/* ---------- 8 Services Card Grid ---------- */
+/* ---------- 7 Services Card Grid ---------- */
 .services-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -808,6 +808,49 @@ button {
   font-size: 0.85rem;
   color: var(--text-muted);
   margin: 0;
+}
+
+.consultants-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.consultant-card {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1.2rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+
+.consultant-photo {
+  display: block;
+  width: 150px;
+  height: 200px;
+  flex: 0 0 150px;
+  object-fit: cover;
+  object-position: center 25%;
+  border-radius: var(--radius-sm);
+}
+
+.consultant-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.3rem;
+}
+
+.consultant-credentials {
+  color: var(--teal);
+  font-weight: 700;
+  margin-bottom: 0.65rem;
+}
+
+.consultant-card p:last-child {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 0;
 }
 
 .why-grid {
@@ -1355,6 +1398,7 @@ button {
   .hero-trust-row,
   .service-tabs-grid,
   .services-grid,
+  .consultants-grid,
   .pillars-grid,
   .sectors-grid,
   .why-grid,
@@ -1369,11 +1413,33 @@ button {
     padding: 3.25rem 0;
   }
 
+  .consultant-card {
+    align-items: flex-start;
+  }
+
+  .consultant-photo {
+    width: 125px;
+    height: 170px;
+    flex-basis: 125px;
+  }
+
   .floating-wa span {
     display: none;
   }
 
   .floating-wa {
     padding: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .consultant-card {
+    flex-direction: column;
+  }
+
+  .consultant-photo {
+    width: 100%;
+    height: 300px;
+    flex-basis: auto;
   }
 }

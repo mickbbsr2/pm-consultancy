@@ -1,5 +1,5 @@
 /**
- * PM Industrial & Project Consultants
+ * PM Industrial Consultancy
  * Interactive Hero Tabs, Navigation, FAQ Accordions & WhatsApp Enquiry Handler
  */
 
@@ -7,116 +7,102 @@ const BUSINESS_WHATSAPP = '919437229269';
 
 const SERVICES_DATA = [
   {
-    id: 'project-feasibility-dpr',
+    id: 'entrepreneur-consultancy',
     num: '01',
-    title: 'Project Feasibility & DPR',
-    tag: 'Service 01 of 08 · Planning & Viability',
+    title: 'Free Consultancy for Entrepreneurs',
+    tag: 'Service 01 of 07 · Entrepreneur Support',
     summary:
-      'Bankable Detailed Project Reports (DPR), Techno-Economic Viability (TEV) studies, and market/cost projections prepared for IDCO land allotment, IPICOL clearances, and bank term loans.',
+      'Initial consultancy for upcoming entrepreneurs exploring a new business or MSME project.',
     points: [
-      'Complete capital cost, working capital & ROI financial modeling',
-      'Aligned with SBI/PSU bank appraisal & MSME subsidy norms',
-      'Process flow, machinery sizing & manpower planning'
+      'Discuss your business idea and project requirements',
+      'Understand relevant registrations and documentation',
+      'Review next steps for project reports, land and incentives'
+    ],
+    url: 'services/entrepreneur-consultancy.html'
+  },
+  {
+    id: 'ein-udyam-registration',
+    num: '02',
+    title: 'EIN & Udyam Registration',
+    tag: 'Service 02 of 07 · Business Registration',
+    summary:
+      'Registration assistance for EIN and Udyam, as listed among the consultancy services.',
+    points: [
+      'Guidance on registration requirements and application details',
+      'Help organize business and promoter information',
+      'Support with submission and follow-up documentation'
+    ],
+    url: 'services/ein-udyam-registration.html'
+  },
+  {
+    id: 'project-feasibility-dpr',
+    num: '03',
+    title: 'Bankable Project Reports (DPR)',
+    tag: 'Service 03 of 07 · Project Reports',
+    summary:
+      'Preparation of bankable Detailed Project Reports to support project planning and finance applications.',
+    points: [
+      'Project profile, proposed activity and investment details',
+      'Project cost and financial projections',
+      'Report documentation for bank and project applications'
     ],
     url: 'services/project-feasibility-dpr.html'
   },
   {
-    id: 'statutory-approvals-licences',
-    num: '02',
-    title: 'Statutory Approvals & Licences',
-    tag: 'Service 02 of 08 · Regulatory Liaison',
+    id: 'industrial-land-allotment',
+    num: '04',
+    title: 'GO-SWIFT & IDCO Land Application',
+    tag: 'Service 04 of 07 · Industrial Land',
     summary:
-      'Single-window coordination for GO-SWIFT, Directorate of Factories & Boilers, Fire NOC, Labour licences, Trade licences, and department clearances across Odisha.',
+      'Assistance with GO-SWIFT applications for allotment of IDCO industrial land.',
     points: [
-      'GO-SWIFT & IPICOL single-window portal filing & follow-up',
-      'Factory plan approval, Factory Licence & Boiler registration',
-      'Fire safety NOC, weights & measures, and local municipal clearances'
+      'Prepare project information for the application',
+      'Organize supporting documents for IDCO land allotment',
+      'Application assistance through the GO-SWIFT portal'
     ],
-    url: 'services/statutory-approvals-licences.html'
+    url: 'services/industrial-land-allotment.html'
   },
   {
     id: 'subsidies-incentives',
-    num: '03',
-    title: 'Subsidies & Incentives',
-    tag: 'Service 03 of 08 · Capital & Interest Relief',
+    num: '05',
+    title: 'MSME Incentives & Subsidies',
+    tag: 'Service 05 of 07 · MSME Support',
     summary:
-      'End-to-end advisory and claim documentation for Odisha Industrial Policy Resolution (IPR), MSME Development Policy, Food Processing incentives, and central PMEGP/CLCSS schemes.',
+      'Preparation assistance for MSME incentive proposals and applicable types of subsidy.',
     points: [
-      'Eligibility assessment across State IPR & Central MSME schemes',
-      'Capital investment subsidy, interest subvention & SGST reimbursement',
-      'Stamp duty exemption, power tariff incentives & claim tracking'
+      'Discuss the proposed project and potential incentive routes',
+      'Organize investment and supporting documents',
+      'Prepare documentation for applicable subsidy proposals'
     ],
     url: 'services/subsidies-incentives.html'
   },
   {
-    id: 'environmental-compliance',
-    num: '04',
-    title: 'Environmental Compliance',
-    tag: 'Service 04 of 08 · OSPCB & Green Clearances',
-    summary:
-      'Timely Consent to Establish (CTE), Consent to Operate (CTO), renewals, and hazardous/plastic waste authorizations with the Odisha State Pollution Control Board (OSPCB).',
-    points: [
-      'Red, Orange & Green category assessment and OSPCB portal filing',
-      'ETP/STP adequacy reporting and air/water compliance documentation',
-      'Periodic consent renewals and annual environmental statements'
-    ],
-    url: 'services/environmental-compliance.html'
-  },
-  {
-    id: 'plant-layout-planning',
-    num: '05',
-    title: 'Plant Layout & Planning',
-    tag: 'Service 05 of 08 · Industrial Engineering',
-    summary:
-      'Practical factory layout, machinery line placement, material handling flow, and utility zoning designed to satisfy Factory Inspector norms and maximize floor efficiency.',
-    points: [
-      'Code-compliant building & machinery layout drawings for approvals',
-      'Raw material, WIP, finished goods & forklift movement optimization',
-      'Electrical load, DG, compressor & utility room sizing'
-    ],
-    url: 'services/plant-layout-planning.html'
-  },
-  {
-    id: 'quality-iso-certification',
+    id: 'production-certificate',
     num: '06',
-    title: 'Quality & ISO Certification',
-    tag: 'Service 06 of 08 · Standards & Audits',
+    title: 'Production Certificate Assistance',
+    tag: 'Service 06 of 07 · Production Certificate',
     summary:
-      'Gap analysis, SOP documentation, internal audits, and certification readiness for ISO 9001, ISO 14001, ISO 45001, FSSAI, and Udyam/ZED quality frameworks.',
+      'Assistance with production certificate applications and related project documentation.',
     points: [
-      'ISO 9001 (QMS), ISO 14001 (EMS) & ISO 45001 (OHSMS) readiness',
-      'FSSAI state/central licensing and GMP/HACCP documentation',
-      'MSME ZED certification support for tender & OEM eligibility'
+      'Review the certificate requirement for your unit',
+      'Organize relevant project and production information',
+      'Prepare and submit supporting application documents'
     ],
-    url: 'services/quality-iso-certification.html'
+    url: 'services/production-certificate.html'
   },
   {
-    id: 'project-finance-bank-loans',
+    id: 'pmegp-assistance',
     num: '07',
-    title: 'Project Finance & Bank Loans',
-    tag: 'Service 07 of 08 · Debt & Working Capital',
+    title: 'PMEGP Application Assistance',
+    tag: 'Service 07 of 07 · PMEGP',
     summary:
-      'Structured CMA data, term loan proposals, CC/working capital appraisal packs, and CGTMSE collateral-free financing support tailored for manufacturing and service enterprises.',
+      'Assistance with PMEGP project applications and the supporting project documentation.',
     points: [
-      'CMA data, DSCR, IRR & sensitivity analysis for credit committees',
-      'New unit term loans, expansion funding & machinery finance',
-      'Coordination through appraisal queries up to sanction & disbursement'
+      'Discuss the proposed enterprise and project requirements',
+      'Prepare supporting project details and documentation',
+      'Application assistance for the PMEGP process'
     ],
-    url: 'services/project-finance-bank-loans.html'
-  },
-  {
-    id: 'industrial-land-allotment',
-    num: '08',
-    title: 'Industrial Land & Allotment',
-    tag: 'Service 08 of 08 · Land & Site Readiness',
-    summary:
-      'Guidance for IDCO industrial estate land applications, land-use conversion, site due diligence, lease documentation, and boundary/utility coordination in Odisha.',
-    points: [
-      'IDCO industrial estate plot application & DPR alignment',
-      'Private industrial land conversion & statutory due diligence',
-      'Possession, lease execution & water/power connection coordination'
-    ],
-    url: 'services/industrial-land-allotment.html'
+    url: 'services/pmegp-assistance.html'
   }
 ];
 
@@ -250,7 +236,7 @@ function initEnquiryForm() {
     }
 
     const messageLines = [
-      '*New Project Enquiry — PM Industrial & Project Consultants*',
+      '*New Project Enquiry — PM Industrial Consultancy*',
       '',
       `*Name:* ${fullName}`,
       `*Phone:* ${phone}`,
